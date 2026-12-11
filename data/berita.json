@@ -1,30 +1,9 @@
 {
- "dikemas_kini": "2026-12-11T06:39:21+00:00",
- "jumlah": 20,
- "jumlah_antarabangsa": 9,
- "ralat": [
-  "RoS kutipan derma: HTTP Error 429: Too Many Requests",
-  "NGO seleweng dana derma: HTTP Error 429: Too Many Requests",
-  "pecah amanah derma NGO: HTTP Error 429: Too Many Requests",
-  "[GB] Malaysia NGO: HTTP Error 429: Too Many Requests"
- ],
+ "dikemas_kini": "2026-12-11T06:42:54+00:00",
+ "jumlah": 15,
+ "jumlah_antarabangsa": 4,
+ "ralat": [],
  "item": [
-  {
-   "tajuk": "Menembusi Sempadan Negara, Klinik Al Fatih Bondowoso Membawa Misi Kemanusiaan ke Malaysia",
-   "pautan": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSm52OTZjbmVVMlFtNElZTEpudXA1Ymo5ZUJsTGZYSHdCM2ppLUtDX2ExU2N1TElhSllmZmxHbmQ3aGRaN0ZVVmlPUWNoSi1WeUl5dGFVS09CR2o4c2hBdUl1NFFxdEhkZEp6ZmJtQS1TMXA2LU9RT0NvcVN0bXVHZmxTSU81OFNjLVRmcmk2d3lJU1dFNDFxYUVXb0VmU1NWUGfSAaIBQVVfeXFMTUpudjk2Y25lVTJRbTRJWUxKbnVwNWJqOWVCbExmWEh3QjNqaS1LQ19hMVNjdUxJYUpZZmZsR25kN2hkWjdGVVZpT1FjaEotVnlJeXRhVUtPQkdqOHNoQXVJdTRRcXRIZGRKemZibUEtUzFwNi1PUU9Db3FTdG11R2ZsU0lPNThTYy1UZnJpNnd5SVNXRTQxcWFFV29FZlNTVlBn?oc=5",
-   "sumber": "Ketik",
-   "sumber_url": "https://ketik.com",
-   "tarikh": "2026-12-11T00:15:00+00:00",
-   "kategori": "Antarabangsa",
-   "kata_kunci": "relawan Malaysia kemanusiaan",
-   "antarabangsa": true,
-   "tajuk_asal": "Tembus Mancanegara, Klinik Al Fatih Bondowoso Bawa Misi Kemanusiaan ke Malaysia",
-   "bahasa_asal": "id",
-   "edisi": "ID",
-   "diterjemah": true,
-   "enjin_terjemah": "mymemory",
-   "jenis": "Berita"
-  },
   {
    "tajuk": "Nestlé Malaysia menyalurkan RM924,000 kepada 21 badan amal sebagai ganjaran kepada pemenang kempen Gaji Seumur Hidup",
    "pautan": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQME43WlBScWg4YTBmakZLQXlkWkZPaG1PTXgzRHNiOTFrSU92VUlsVWZ3NTJPNlNSUkJxckFJT1lkaGpmSVRTSEtjUHdKaE9pYzhCanZ0RFNralVHVjRVSDQ2RlhVMzVXZlJDNDBJalVCSF9zLS02TlhpRnkyRHhaTXR5YXlidmtYLUo2WFNoSXVXdmRGYTVFNlBzQjFWNEJaVlM1YjNzNUU1aW90MjN2OTh2NjZ3cWE0aXlCU1hB?oc=5",
@@ -42,22 +21,6 @@
    "jenis": "Berita"
   },
   {
-   "tajuk": "Michelle Yeoh dipuji sebagai ‘kebanggaan Malaysia’ atas sumbangan AS$25,000 kepada Jacky Liang",
-   "pautan": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU25PTjRuRVh2cmVaOHRPNGltSmJnRXo4RlNOQnI1YXRseXdlS2RlQ2tfZXNTMWd6Y21JeF9SdVotUHRCUnZiaU1PbHBZaHl4dTNmcjdad1g5Z1V2bHgzZFNKMjFudHhBcXBmdjJWTDI2WlNNVVZYV2oyV2pBaXB6WWtncGU4Tnk4NU5EcVM2UmN2R256cFZCVGRIZlZCblFYaVphcnNnT3Z2aTR3M1E4VUVnaHQ5VG96a0o1bkRmZFdIQ1RsblZaYUxn0gHKAUFVX3lxTE9uOVVHTWN4cVlMZjB0aGk5QktpZFpSSlVYdkxwM2ZFOGU2SUlQbWZZRkRVeVJoaVU0bUQxZm9Fcjg4QlZ5enNDR0VWWWRJMVpNcndVSGxXcC1UUGt1cVRrOS1RdVh4Ul9TbVI1eTdSRmF5amhRRjBuZDFFSTRIQ1labXBTY3lzTktlYVlwbEVMM3FCOElEMjJGcFljQW1UcUk4UmRnRnlLNUYtcnVkZEpfbUtMaDdjbG8ySjMwTnZkd2JoWXBpcjJLbUE?oc=5",
-   "sumber": "South China Morning Post",
-   "sumber_url": "https://www.scmp.com",
-   "tarikh": "2026-12-09T06:52:55+00:00",
-   "kategori": "Antarabangsa",
-   "kata_kunci": "Malaysia charity donations",
-   "antarabangsa": true,
-   "tajuk_asal": "Michelle Yeoh hailed as ‘pride of Malaysia’ over US$25,000 Jacky Liang donation",
-   "bahasa_asal": "en",
-   "edisi": "US",
-   "diterjemah": true,
-   "enjin_terjemah": "mymemory",
-   "jenis": "Berita"
-  },
-  {
    "tajuk": "RCI Tabung Haji jadi pengajaran, kewangan sosial Islam perlu kukuh tadbir urus",
    "pautan": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0diLTh3M0dJY2V0MWtCYTNWWVJSNkdTTWdlOHdRNEtMWmQyQm5XSUYxaDRZUVQ2X1VTX1p3QlNLT1VVTWMzbjFYVmlIcW9ZZzlWZ1dERFhXeHc4Z28ySzRUWmxOMzJzblN3QkpSWGRnRzM4cUp6WUZlM3kzSkltSHBUQWNPckJmdjhWS21xLUtCMVZOLVVWZ3QybDJCcENBeEQ0cW5IcWx2VDl0ZDVNY3RpNy1BQ2NLa2JCOQ?oc=5",
    "sumber": "Astro Awani",
@@ -65,22 +28,6 @@
    "tarikh": "2026-12-08T08:35:00+00:00",
    "kategori": "Agama & zakat",
    "kata_kunci": "NGO Islam tadbir urus dana"
-  },
-  {
-   "tajuk": "Hadir ke Semarak Kasih Suria di Sabah, PP Muhammadiyah Jajaki Kerja Sama Kemanusiaan Indonesia-Malaysia",
-   "pautan": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVpjTTZBTWNOSmpLRmxOVFEwM0tJd2NuZ2EybVN0VmhqalIwTjZsNnFEUHdGdWVoalNfdDgzV1R3R0NGSEs3TWp0WmJKR3VSVDJnb0IzZ3ZibmdJV3lfY1lFOGZWRU05NDl5N3F1cE84NXNHME1tNVpDZ0hpYVRpZWRpZnFPdUpOM3JTMnB2YW9iMDU1TjNTSENvdTh6TXl5YXZUNm96V2pHaGlnYUJIc3NhUmVIdkk?oc=5",
-   "sumber": "tvMu",
-   "sumber_url": "https://tvmu.tv",
-   "tarikh": "2026-12-07T16:22:00+00:00",
-   "kategori": "Antarabangsa",
-   "kata_kunci": "yayasan Malaysia bantuan",
-   "antarabangsa": true,
-   "tajuk_asal": "Hadiri Semarak Kasih Suria di Sabah, PP Muhammadiyah Jajaki Kerja Sama Kemanusiaan Indonesia-Malaysia",
-   "bahasa_asal": "id",
-   "edisi": "ID",
-   "diterjemah": true,
-   "enjin_terjemah": "mymemory",
-   "jenis": "Berita"
   },
   {
    "tajuk": "Al-Habbash Membincangkan Penyelarasan Usaha Bantuan Gaza dengan Organisasi Masyarakat Sivil Malaysia",
@@ -108,22 +55,6 @@
    "kata_kunci": "NGO Islam tadbir urus dana"
   },
   {
-   "tajuk": "50 Sukarelawan Canon Malaysia Membungkuskan Makanan untuk 400 Orang",
-   "pautan": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04dWt6NmFuNHd4MlVkOXdUMGhBOGFkdXdOSE5CYUhYN29IeXVfX3hRc0pSeWliZUhVeUZXM0w3WUl4cjVIa1FWb185TW8xN2NsYV93VzJINGRVb1lMMXNndjJnNm0wZ3pDVFFWeWhQVGY2YXM1Y0tIUA?oc=5",
-   "sumber": "www.techbarrista.com",
-   "sumber_url": "https://www.techbarrista.com",
-   "tarikh": "2026-12-04T09:00:00+00:00",
-   "kategori": "Antarabangsa",
-   "kata_kunci": "Malaysia charity donations",
-   "antarabangsa": true,
-   "tajuk_asal": "50 Canon Malaysia Volunteers Pack Food for 400",
-   "bahasa_asal": "en",
-   "edisi": "US",
-   "diterjemah": true,
-   "enjin_terjemah": "mymemory",
-   "jenis": "Berita"
-  },
-  {
    "tajuk": "Universiti Tsukuba, Malaysia Menyelenggarakan Acara Bersama dengan Yayasan Tokyo ―Mempromosikan Pertukaran Intelek Antara Jepun dan Malaysia Melalui Acara Sumbangan Buku & Dialog Akademik PROJEK READ JAPAN―",
    "pautan": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yRlFnNk5EeGdyYXUxNkJMOGd4U0lreFYwR2RCWTFiZFRjeXRjUXVHcUNpS1A5VXVpN2FVTkVUYjM2SU04RkxXTFpWYzJrOVQySGxnNUo3bFpnN29lZkxUVnlnUQ?oc=5",
    "sumber": "筑波大学",
@@ -143,6 +74,7 @@
    "tajuk": "Bekas pengarah NGO didakwa pecah amanah babitkan lebih RM85,000",
    "pautan": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZW9UUndLOGktNXJlTGN5Tk5NNjlING5JTnpoMUVKNHo2SV9BdENQZEZ1ZTdZbk8ybWwxZVRwQnJveGk5b0Fiem9pd0w1Ri1ZaFpWTi13QTRIUVpRb282RnVSQms2c25xNWY0aEtwUkdkdEFjYW9Bb0VEX21ZdTNCeXZKQVg4b0hhY2o0anZ0R2IyY0hzUEFOQU5BQmdZSTFJZWJBRjVRb04?oc=5",
    "sumber": "Astro Awani",
+   "sumber_url": "https://www.astroawani.com",
    "tarikh": "2026-12-02T14:15:00+00:00",
    "kategori": "Penguatkuasaan",
    "kata_kunci": "pecah amanah derma NGO"
@@ -167,6 +99,7 @@
    "tajuk": "“Tempat itu nak dirobohkan, tiba-tiba NGO datang bersihkan” - TMB Kelantan Ulas Isu Roboh ‘Bus Stop’",
    "pautan": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkhSMktnaEtEWTVkMU9vRDZXSkRvTXhLNjRDR3NzNV9RM09mcDFIRUZ6dTYwQXBYQkhfVVZsenE4elNjRjdBRzc3TXB5bmhEX0hQUkpFMGQxSk00d012MmVYejFRUFVWcXFZcF93S3FNb0gycmF1cWlMdEEzSloxZGtkS21DSHVIRTJ0NnVvQjNoVTU1bGxldFNhRjVhZ2ZlR2w1QUstUmNZdi1JUEU0elRfQmhnWUlm?oc=5",
    "sumber": "Lobak Merah",
+   "sumber_url": "https://lobakmerah.com",
    "tarikh": "2026-11-24T08:00:00+00:00",
    "kategori": "Penguatkuasaan",
    "kata_kunci": "NGO seleweng dana derma"
@@ -181,20 +114,13 @@
    "kata_kunci": "\"Akta Pertubuhan\" pindaan"
   },
   {
-   "tajuk": "Lelaki Malaysia, 23 tahun, menyelamatkan nyawa melalui pendermaan organ selepas kemalangan jalan raya maut",
-   "pautan": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTktfVmNrSFQ5eVdCX2ZEX0hpZXVkdE5teUZXYVlaZU01N3E1ekV0Zk1ZdVZQa1h6WG82cnZjM3JZTHJtNHRBWm5Ndlk5aHR6eV9aRkpfQkVxckl3LU5fR1ZfbWU0YWtsU1FLTmx3cGxDRVgzY1lTS05Wbk9wcndoUnBwOFVoNkJEWENhWGRkcV9lNXFWSVR5MENYVS1Hd0xMbnEtQkJDZ3JEdVZZYUVVQUw3VTU4WmtKNFhnSFJ3RQ?oc=5",
-   "sumber": "The Online Citizen",
-   "sumber_url": "https://news.theonlinecitizen.com",
-   "tarikh": "2026-11-20T08:00:00+00:00",
-   "kategori": "Antarabangsa",
-   "kata_kunci": "Malaysia charity donations",
-   "antarabangsa": true,
-   "tajuk_asal": "Malaysian man, 23, saves lives through organ donation after fatal road accident",
-   "bahasa_asal": "en",
-   "edisi": "US",
-   "diterjemah": true,
-   "enjin_terjemah": "mymemory",
-   "jenis": "Berita"
+   "tajuk": "Pengarah NGO ditahan di KLIA2, disyaki seleweng dana RM85,468",
+   "pautan": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNHd3TE4tVUg1aHAzZU5Wd1puTFdRQk9neFpIeHdyci1VX1dMclRINXhXLU96ZUw4a2k2WURsdXlUZDNBTGl1cnI0OE4teFFweXQ0MUljckhLQVIzUUhuTkxHMVFZRkVfRWF0UXMyeFNwRmtBcDBnNy1jczFFVU9tLUxjRjk3c29vN2xRU2R1UEpVX2xyY0lGMURVYnVYanVVOC00Q0Nqbll1SE8tdDk4ZjREWdIBuAFBVV95cUxNaFk5UXl2MjlWNVU2ZHBOZDVOcmxrVXpRWU5PeXd4WktSbERrY2wwRW50V0w0MHhBaDZmM01pOG5yRmlVdGJyMFJXZnVUUXlEcER6ejFzakNibkNtbXo5VXBkMEtHaVBnekF4cm9RbWE2SjJsVDdvRnduQmFJX0dGOFl4Y2hkaU1mRHJhMmo3Y0VqOWU4bGllRExFZHc5ZmpWZUx0ekhlUnI5UnZaWnBVeERjSmNLR0dY?oc=5",
+   "sumber": "Berita Harian",
+   "sumber_url": "https://www.bharian.com.my",
+   "tarikh": "2026-11-19T08:00:00+00:00",
+   "kategori": "Penguatkuasaan",
+   "kata_kunci": "NGO seleweng dana derma"
   },
   {
    "tajuk": "Banjir Mon­sun: 7,997 Sukarelawan Yayasan Ikhlas Sedia Digerakkan",
@@ -204,14 +130,6 @@
    "tarikh": "2026-11-19T08:00:00+00:00",
    "kategori": "Yayasan Ikhlas",
    "kata_kunci": "\"Yayasan Ikhlas\""
-  },
-  {
-   "tajuk": "Pengarah NGO ditahan di KLIA2, disyaki seleweng dana RM85,468",
-   "pautan": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNHd3TE4tVUg1aHAzZU5Wd1puTFdRQk9neFpIeHdyci1VX1dMclRINXhXLU96ZUw4a2k2WURsdXlUZDNBTGl1cnI0OE4teFFweXQ0MUljckhLQVIzUUhuTkxHMVFZRkVfRWF0UXMyeFNwRmtBcDBnNy1jczFFVU9tLUxjRjk3c29vN2xRU2R1UEpVX2xyY0lGMURVYnVYanVVOC00Q0Nqbll1SE8tdDk4ZjREWdIBuAFBVV95cUxNaFk5UXl2MjlWNVU2ZHBOZDVOcmxrVXpRWU5PeXd4WktSbERrY2wwRW50V0w0MHhBaDZmM01pOG5yRmlVdGJyMFJXZnVUUXlEcER6ejFzakNibkNtbXo5VXBkMEtHaVBnekF4cm9RbWE2SjJsVDdvRnduQmFJX0dGOFl4Y2hkaU1mRHJhMmo3Y0VqOWU4bGllRExFZHc5ZmpWZUx0ekhlUnI5UnZaWnBVeERjSmNLR0dY?oc=5",
-   "sumber": "Berita Harian",
-   "tarikh": "2026-11-19T08:00:00+00:00",
-   "kategori": "Penguatkuasaan",
-   "kata_kunci": "NGO seleweng dana derma"
   },
   {
    "tajuk": "Yayasan Ikhlas siapkan 8,000 sukarelawan hadapi banjir",
@@ -233,7 +151,7 @@
   },
   {
    "tajuk": "Yayasan Ikhlas lancar Misi Bantuan Bencana Banjir MTL 2026/2027",
-   "pautan": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTzlSSGZaWVdJTzZQLUluNjdfdElnNGpvWUtkTFNGT05BTDJfU25VM1RDUWpKeFpRalFtQmhCWF9QVWRYZEFuTzh2VHZ4b3luSUJkLXdfcXJjdnhYMnRHQ3h5a0VoX0N3SUJhZG4tbE9nTFdXRExtUHVObVZ1d09CSFNleWRWcnZSNU02dHFoT3hSMEl0LUtwNkhtQjlaMkJBWkhGVFgyTmdCblVlZ1ZQZ3VoM0N4NDd0UTFxMFZWSDTSAcYBQVVfeXFMTTBuUEx3d2xTMXJseWE4YmV0ZHVaM21aRExlcE11bEpIUmVGRHNTZkk4ZzhKT0xEd1o0OV9UY3I1X2xDUjZtQXR5Y00yWVRuajhHUzM3ZDhiVzI5dXRtX3ZsX0RWenBMVExJLW9Dc2Z2b2MxeXlIV1NRNzBTSVhOYTlJYUFxVF9yeTBmNjZVdm5NZzVkNWlnLWxLaUhRenl2SWNIS2RmZDlRSUNLWTVxQlFYS1Q2RWhVMkdXRXFENWhSTGRPRV9n?oc=5",
+   "pautan": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVBlRDZHYWRmVWxBSVI3QzRRTEVJYkFNdkpHZ3FCakc0Q05PcWk5SGtxei1JbHhKUFg1QjZscmNrVE1XaHA5TWJzV0taZjVaZXVGU1c0ODhWMlJaNkNNdXVkTVRqSHlIR0FPdEpPNVlKY2JkUUVlNjhETmpYRTg0MEtxRkRnU3p1QlV1WEhFMTR3OTlsc01jdERDeEk1cE5ONjAxVHYwQ200eTNOSENpLXJYWWhPb2cwVXlEZTVUakt4blFjM19YUFppSGJVeUNENG5Z0gHGAUFVX3lxTE0wblBMd3dsUzFybHlhOGJldGR1WjNtWkRMZXBNdWxKSFJlRkRzU2ZJOGc4Sk9MRHdaNDlfVGNyNV9sQ1I2bUF0eWNNMllUbmo4R1MzN2Q4YlcyOXV0bV92bF9EVnpwTFRMSS1vQ3Nmdm9jMXl5SFdTUTcwU0lYTmE5SWFBcVRfcnkwZjY2VXZuTWc1ZDVpZy1sS2lIUXp5dkljSEtkZmQ5UUlDS1k1cUJRWEtUNkVoVTJHV0VxRDVoUkxkT0VfZw?oc=5",
    "sumber": "Harian Metro",
    "sumber_url": "https://www.hmetro.com.my",
    "tarikh": "2026-11-15T08:00:00+00:00",
