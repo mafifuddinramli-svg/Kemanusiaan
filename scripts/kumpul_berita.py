@@ -163,9 +163,9 @@ def jenis_antarabangsa(it: dict) -> str:
 
 
 # ------------------------------------------------------------------ fetch
-def rss_url(q: str, hl="ms", gl="MY", ceid="MY:ms") -> str:
+def rss_url(q: str, hl="ms", gl="MY", ceid="MY:ms", tempoh="30d") -> str:
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": q + " when:30d", "hl": hl, "gl": gl, "ceid": ceid}
+        {"q": q + " when:" + tempoh, "hl": hl, "gl": gl, "ceid": ceid}
     )
 
 
@@ -256,13 +256,13 @@ def kumpul_domestik(ralat):
     return hasil
 
 
-def kumpul_antarabangsa(ralat):
+def kumpul_antarabangsa(ralat, tempoh="30d"):
     hasil = []
     kerja = [(q, e, "en") for q in CARIAN_ANTARABANGSA_EN for e in EDISI_EN] + \
             [(q, e, "id") for q in CARIAN_ANTARABANGSA_ID for e in EDISI_ID]
     for q, (negara, hl, ceid), bahasa in kerja:
         try:
-            for it in parse(fetch(rss_url(q, hl=hl, gl=negara, ceid=ceid)), "Antarabangsa", q):
+            for it in parse(fetch(rss_url(q, hl=hl, gl=negara, ceid=ceid, tempoh=tempoh)), "Antarabangsa", q):
                 it.update({"antarabangsa": True, "tajuk_asal": it["tajuk"],
                            "bahasa_asal": bahasa, "edisi": negara})
                 hasil.append(it)
@@ -282,7 +282,9 @@ def main() -> int:
 
     ralat = []
     domestik = kumpul_domestik(ralat)
-    antara = [it for it in kumpul_antarabangsa(ralat) if relevan(it)]
+    # Selagi stok antarabangsa sedikit, lihat ke belakang 90 hari untuk mengisi arkib
+    stok = sum(1 for i in lama if i.get("antarabangsa"))
+    antara = [it for it in kumpul_antarabangsa(ralat, "90d" if stok < 20 else "30d") if relevan(it)]
 
     # Terjemah hanya item antarabangsa yang belum pernah disimpan
     sudah = {(i.get("tajuk_asal") or "").lower() for i in lama if i.get("antarabangsa")}
