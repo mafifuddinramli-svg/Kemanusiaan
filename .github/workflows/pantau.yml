@@ -2,8 +2,8 @@ name: Pantau berita NGO
 
 on:
   schedule:
-    # Setiap Isnin, 08:17 waktu Malaysia (00:17 UTC)
-    - cron: "17 0 * * 1"
+    # Setiap hari, 08:17 waktu Malaysia (00:17 UTC)
+    - cron: "17 0 * * *"
   workflow_dispatch: {}
 
 permissions:

@@ -5,7 +5,7 @@ Laman pantauan undang-undang, garis panduan dan penguatkuasaan terhadap NGO dan 
 - `index.html` – laman utama (GitHub Pages).
 - `data/berita.json` – berita yang dikumpul automatik.
 - `scripts/kumpul_berita.py` – pengumpul berita (Google News RSS, pustaka standard Python sahaja).
-- `.github/workflows/pantau.yml` – berjalan setiap Isnin 08:17 waktu Malaysia, atau secara manual (Actions → Pantau berita NGO → Run workflow).
+- `.github/workflows/pantau.yml` – berjalan setiap hari 08:17 waktu Malaysia, atau secara manual (Actions → Pantau berita NGO → Run workflow).
 
 ## Tambah kata kunci
 
