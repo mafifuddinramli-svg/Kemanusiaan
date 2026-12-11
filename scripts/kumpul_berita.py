@@ -51,6 +51,27 @@ KATEGORI = {
 }
 
 
+# Tajuk mesti mengandungi sekurang-kurangnya satu kata ini (huruf kecil).
+# Kategori "Yayasan Ikhlas" pula mesti menyebut "ikhlas" dalam tajuk.
+KATA_RELEVAN = [
+    "ngo", "npo", "derma", "yayasan", "pertubuhan", "amal", "kebajikan", "zakat", "infak",
+    "sedekah", "wakaf", "sumbangan", "dana awam", "kutipan", "charity", "charities",
+    "donation", "donor", "dana", "tabung", "ros", "ssm", "lhdn", "sprm", "macc", "pecah amanah", "kemanusiaan",
+]
+SYARAT_KATEGORI = {"Yayasan Ikhlas": ["ikhlas"]}
+SUMBER_DISEKAT = ["vietnam.vn"]
+
+
+def relevan(it: dict) -> bool:
+    t = " " + it.get("tajuk", "").lower() + " "
+    if it.get("sumber", "").lower() in SUMBER_DISEKAT:
+        return False
+    wajib = SYARAT_KATEGORI.get(it.get("kategori"))
+    if wajib and not any(w in t for w in wajib):
+        return False
+    return any((" " + k + " ") in t or (len(k) > 4 and k in t) for k in KATA_RELEVAN)
+
+
 def rss_url(q: str) -> str:
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": q + " when:30d", "hl": "ms", "gl": "MY", "ceid": "MY:ms"}
@@ -110,6 +131,8 @@ def main() -> int:
     # Gabung & buang pendua (ikut tajuk), simpan yang terbaharu dahulu
     dilihat, gabung = set(), []
     for it in sorted(baharu + lama, key=lambda x: x.get("tarikh", ""), reverse=True):
+        if not relevan(it):
+            continue
         kunci = it["tajuk"].lower()
         if kunci in dilihat:
             continue
