@@ -109,12 +109,14 @@ DOMAIN_MALAYSIA = [
     "thevibes.com", "malaysianow.com", "bernama.com", "astroawani.com", "says.com",
     "theborneopost.com", "malaysiagazette.com", "sinchew.com.my", "codeblue.galencentre.org",
     "focusmalaysia.my", "theanalyst.my", "therakyatpost.com", "worldofbuzz.com",
+    "themalaysianreserve.com", "newswav.com", "jesseltontimes.com", "dailyexpress.com.my",
 ]
 
 SUMBER_PANDANGAN = ["thediplomat", "fulcrum", "eastasiaforum", "lowyinstitute", "brookings",
                     "carnegie", "csis", "iseas", "opinion", "commentary"]
 SUMBER_KENYATAAN = ["hrw.org", "amnesty", "civicus", "un.org", "ohchr", "unhcr", "fatf",
-                    "state.gov", "europa.eu", "transparency.org"]
+                    "state.gov", "europa.eu", "transparency.org", "fortifyrights", "article19",
+                    "forum-asia", "frontlinedefenders", "ifex"]
 KATA_PANDANGAN = ["opinion", "commentary", "op-ed", "analysis", "why ", "how ", "the case for",
                   "lessons", "perspective", "view:"]
 KATA_KENYATAAN = [" says", " urges", " calls ", " call on", " statement", " condemns", " welcomes",
@@ -322,6 +324,8 @@ def main() -> int:
         if kunci in dilihat:
             continue
         dilihat.add(kunci)
+        if it.get("antarabangsa"):
+            it["jenis"] = jenis_antarabangsa(it)
         gabung.append(it)
 
     simpan = gabung[:MAX_ITEMS]
