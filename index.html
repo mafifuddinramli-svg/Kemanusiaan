@@ -109,6 +109,9 @@
   .check{list-style:none;padding:0;margin:0 0 26px}
   .check li{padding:8px 0 8px 28px;border-bottom:1px solid var(--line);position:relative;font-size:14px}
   .check li:before{content:"";position:absolute;left:2px;top:12px;width:13px;height:13px;border:2px solid var(--red)}
+  .asal{display:block;font-size:12.5px;color:var(--muted);font-style:italic;margin:2px 0 3px;line-height:1.45}
+  .badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--soft);color:var(--ink-2);border:1px solid var(--line);padding:0 6px;margin-left:6px;vertical-align:1px}
+  .badge.mt{border-color:#e8c9ca;color:var(--red);background:#fdf3f3}
   .note{font-size:12.5px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
 
   footer{background:var(--ink);color:#bbb;font-size:13px;padding:34px 0 22px}
@@ -146,6 +149,7 @@
     <button role="tab" data-go="radar">Radar</button>
     <button role="tab" data-go="ngo">NGO</button>
     <button role="tab" data-go="yayasan">Yayasan</button>
+    <button role="tab" data-go="antarabangsa">Antarabangsa</button>
     <button role="tab" data-go="perundangan">Perundangan</button>
     <button role="tab" data-go="semak">Semak NGO</button>
     <button role="tab" data-go="sumber">Sumber</button>
@@ -273,6 +277,33 @@
   </div>
 </section>
 
+<section class="page" id="p-antarabangsa">
+  <div class="grid">
+    <div>
+      <div class="crumb"><b>Suara luar</b> · Antarabangsa</div>
+      <h1 class="title">Pandangan antarabangsa terhadap NGO &amp; yayasan Malaysia</h1>
+      <p class="intro">Berita, pandangan dan kenyataan dari media serta organisasi luar negara tentang NGO dan yayasan di Malaysia. Tajuk diterjemah automatik ke Bahasa Malaysia, dan tajuk asal dipaparkan di bawahnya.</p>
+      <div class="sec-h"><h2><i>●</i> Suara luar</h2><div class="filters" id="filters-intl"></div></div>
+      <ul class="radar" id="list-intl"></ul>
+      <div class="pager" id="pager-intl"></div>
+    </div>
+    <aside>
+      <div class="box"><h3>Ikut jenis</h3><ul class="counts" id="counts-intl"></ul></div>
+      <div class="box"><h3>Edisi dipantau</h3>
+        <ul class="cal">
+          <li><span class="when">Berita</span><span>Google News edisi AS, UK, Singapura, Australia, India dan Indonesia</span></li>
+          <li><span class="when">Kenyataan</span><span>Human Rights Watch, Amnesty International, CIVICUS</span></li>
+          <li><span class="when">Pandangan</span><span>The Diplomat, Fulcrum (ISEAS), East Asia Forum</span></li>
+        </ul>
+      </div>
+      <div class="box promo">
+        <h3>Terjemahan mesin</h3>
+        <p>Terjemahan dibuat secara automatik dan mungkin kurang tepat. Rujuk tajuk asal dan artikel sumber sebelum memetik.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
 <section class="page" id="p-perundangan">
   <div class="crumb"><b>Analisis</b> · Perundangan</div>
   <h1 class="title">Peta perundangan NGO &amp; yayasan</h1>
@@ -340,7 +371,7 @@
   <div class="wrap">
     <div class="cols">
       <div><div class="fname">PANTAU<span>.</span>KEMANUSIAAN</div><p>Portal pantauan kawal selia, pematuhan dan penguatkuasaan NGO dan yayasan di Malaysia. Berita dikemas kini automatik setiap hari.</p></div>
-      <div><h5>Seksyen</h5><a href="#radar" data-go="radar">Radar</a><a href="#ngo" data-go="ngo">NGO</a><a href="#yayasan" data-go="yayasan">Yayasan</a></div>
+      <div><h5>Seksyen</h5><a href="#radar" data-go="radar">Radar</a><a href="#ngo" data-go="ngo">NGO</a><a href="#yayasan" data-go="yayasan">Yayasan</a><a href="#antarabangsa" data-go="antarabangsa">Antarabangsa</a></div>
       <div><h5>Analisis</h5><a href="#perundangan" data-go="perundangan">Perundangan</a><a href="#semak" data-go="semak">Semak NGO</a><a href="#sumber" data-go="sumber">Sumber</a></div>
       <div><h5>Rasmi</h5><a href="https://www.hasil.gov.my/institusi-organisasi-tabung/" target="_blank" rel="noopener">LHDN</a><a href="https://ssm.com.my/Pages/Services/Registration-of-Company-(ROC)/CLBG/CLBG.aspx" target="_blank" rel="noopener">SSM</a><a href="https://hansard.parlimen.gov.my/" target="_blank" rel="noopener">Hansard</a></div>
     </div>
@@ -358,7 +389,7 @@
   function d(iso){var x=new Date(iso);return isNaN(x)?null:x}
   var now=new Date();$("today").textContent=HARI[now.getDay()]+", "+now.getDate()+" "+BULAN_P[now.getMonth()]+" "+now.getFullYear();
 
-  var pages=["radar","ngo","yayasan","perundangan","semak","sumber"];
+  var pages=["radar","ngo","yayasan","antarabangsa","perundangan","semak","sumber"];
   function go(p,scroll){
     if(pages.indexOf(p)<0)p="radar";
     pages.forEach(function(x){$("p-"+x).classList.toggle("on",x===p)});
@@ -375,7 +406,11 @@
   function tgl(x){return x?'<span class="d">'+x.getDate()+" "+BULAN[x.getMonth()]+"<small>"+x.getFullYear()+"</small></span>":'<span class="d">—</span>'}
   function li(i,compact){
     var x=d(i.tarikh);
-    return '<li>'+tgl(x)+'<div>'+(compact?'':'<span class="kicker">'+esc(i.kategori)+'</span>')+'<a href="'+esc(i.pautan)+'" target="_blank" rel="noopener"><h3>'+esc(i.tajuk)+'</h3></a><div class="src">'+esc(i.sumber)+'</div></div></li>';
+    var intl=!!i.antarabangsa, kick=intl?"Antarabangsa"+(i.jenis?" · "+i.jenis:""):i.kategori;
+    var asal=(intl&&i.diterjemah&&i.tajuk_asal&&i.tajuk_asal!==i.tajuk)?'<span class="asal">Asal ('+esc((i.bahasa_asal||"").toUpperCase())+'): '+esc(i.tajuk_asal)+'</span>':'';
+    var badge=intl?(i.diterjemah?'<span class="badge mt">Diterjemah</span>':'<span class="badge">'+esc((i.bahasa_asal||"").toUpperCase())+'</span>'):'';
+    var src=esc(i.sumber)+(intl&&i.edisi?' · edisi '+esc(i.edisi):'');
+    return '<li>'+tgl(x)+'<div>'+(compact?'':'<span class="kicker">'+esc(kick)+'</span>'+badge)+'<a href="'+esc(i.pautan)+'" target="_blank" rel="noopener"><h3>'+esc(i.tajuk)+'</h3></a>'+asal+'<div class="src">'+src+'</div></div></li>';
   }
   function tapis(){var q=$("q").value.toLowerCase();return semua.filter(function(i){return (aktif==="Semua"||i.kategori===aktif)&&(!q||(i.tajuk+" "+i.sumber).toLowerCase().indexOf(q)>=0)})}
   function lukisRadar(){
@@ -397,6 +432,20 @@
     var s=semua.filter(function(i){return entiti(i)===jenis}).slice(0,10);
     $(id).innerHTML=s.length?s.map(function(i){return li(i,true)}).join(""):'<li class="empty">Belum ada berita.</li>';
   }
+  var aktifIntl="Semua",hadIntl=15;
+  function lukisIntl(){
+    var intl=semua.filter(function(i){return i.antarabangsa});
+    var jenis=["Semua","Berita","Pandangan","Kenyataan"];
+    $("filters-intl").innerHTML=jenis.map(function(k){return '<button aria-pressed="'+(k===aktifIntl)+'" data-k="'+k+'">'+k+'</button>'}).join("");
+    $("filters-intl").querySelectorAll("button").forEach(function(b){b.onclick=function(){aktifIntl=b.dataset.k;hadIntl=15;lukisIntl()}});
+    var c={Berita:0,Pandangan:0,Kenyataan:0};intl.forEach(function(i){c[i.jenis||"Berita"]=(c[i.jenis||"Berita"]||0)+1});
+    $("counts-intl").innerHTML=Object.keys(c).map(function(k){return '<li data-k="'+k+'"><span>'+k+'</span><b>'+c[k]+'</b></li>'}).join("");
+    $("counts-intl").querySelectorAll("li").forEach(function(l){l.onclick=function(){aktifIntl=l.dataset.k;hadIntl=15;lukisIntl()}});
+    var s=intl.filter(function(i){return aktifIntl==="Semua"||(i.jenis||"Berita")===aktifIntl});
+    $("list-intl").innerHTML=s.length?s.slice(0,hadIntl).map(function(i){return li(i)}).join(""):'<li class="empty">Belum ada item antarabangsa. Ia akan muncul selepas larian automatik seterusnya.</li>';
+    $("pager-intl").innerHTML=s.length>hadIntl?'<button id="lagi-intl">Lagi ('+(s.length-hadIntl)+')</button>':"";
+    if($("lagi-intl"))$("lagi-intl").onclick=function(){hadIntl+=15;lukisIntl()};
+  }
   function lukisTicker(){
     var s=semua.slice(0,12);if(!s.length){$("ticker").innerHTML="<span>Belum ada berita.</span>";return}
     var h=s.map(function(i){var x=d(i.tarikh);return '<a href="'+esc(i.pautan)+'" target="_blank" rel="noopener"><b>'+(x?x.getDate()+" "+BULAN[x.getMonth()]:"")+'</b>'+esc(i.tajuk)+'</a>'}).join("");
@@ -407,7 +456,7 @@
     semua=(j.item||[]).slice().sort(function(a,b){return (b.tarikh||"").localeCompare(a.tarikh||"")});
     var u=d(j.dikemas_kini);
     $("updated").textContent="Data berita: "+(u?u.getDate()+" "+BULAN[u.getMonth()]+" "+u.getFullYear()+", "+u.toLocaleTimeString("ms-MY",{hour:"2-digit",minute:"2-digit"}):"—")+" · "+semua.length+" item";
-    lukisTicker();lukisFilter();lukisRadar();lukisEntiti("radar-ngo","ngo");lukisEntiti("radar-yayasan","yayasan");
+    lukisTicker();lukisFilter();lukisRadar();lukisEntiti("radar-ngo","ngo");lukisEntiti("radar-yayasan","yayasan");lukisIntl();
   }).catch(function(){$("radar-list").innerHTML='<li class="empty">Gagal memuatkan data berita.</li>';$("ticker").innerHTML="<span>—</span>"});
 })();
 </script>
