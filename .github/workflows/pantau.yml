@@ -1,0 +1,28 @@
+name: Pantau berita NGO
+
+on:
+  schedule:
+    # Setiap Isnin, 08:17 waktu Malaysia (00:17 UTC)
+    - cron: "17 0 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  kumpul:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kumpul berita
+        run: python scripts/kumpul_berita.py
+      - name: Simpan perubahan
+        run: |
+          git config user.name "pantau-bot"
+          git config user.email "pantau-bot@users.noreply.github.com"
+          git add data/berita.json
+          git diff --cached --quiet || git commit -m "Kemas kini berita $(date -u +%Y-%m-%d)"
+          git push

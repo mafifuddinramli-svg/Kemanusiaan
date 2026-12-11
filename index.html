@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantau Kemanusiaan – Kawal Selia NGO &amp; Yayasan Malaysia</title>
+<style>
+  :root{--bg:#f7f6f2;--card:#fff;--ink:#1d2321;--muted:#5d6763;--line:#e3e1da;--accent:#0f6b5c;--accent-2:#e7f2ef;--warn:#9a5b00;--warn-bg:#fdf3e2}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--accent);color:#fff;padding:2.2rem 1.2rem 1.6rem}
+  header .wrap{max-width:1080px;margin:auto}
+  header h1{margin:0 0 .3rem;font-size:1.8rem;letter-spacing:-.01em}
+  header p{margin:0;opacity:.9}
+  nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{max-width:1080px;margin:auto;display:flex;gap:1.2rem;overflow-x:auto;padding:.7rem 1.2rem}
+  nav a{color:var(--muted);text-decoration:none;white-space:nowrap;font-size:.93rem}
+  nav a:hover{color:var(--accent)}
+  main{max-width:1080px;margin:auto;padding:1.4rem 1.2rem 3rem}
+  section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.3rem 1.4rem;margin-bottom:1.3rem}
+  h2{margin:0 0 .6rem;font-size:1.25rem}
+  .lead{color:var(--muted);margin-top:0}
+  ul.key{padding-left:1.1rem;margin:.4rem 0}
+  ul.key li{margin:.35rem 0}
+  .tbl{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:.92rem}
+  th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-bottom:1px solid var(--line)}
+  th{background:var(--accent-2);font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 1rem}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .news{list-style:none;padding:0;margin:0}
+  .news li{padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .news a{color:var(--ink);font-weight:600;text-decoration:none}
+  .news a:hover{color:var(--accent);text-decoration:underline}
+  .meta{font-size:.82rem;color:var(--muted)}
+  .tag{display:inline-block;font-size:.75rem;background:var(--accent-2);color:var(--accent);border-radius:4px;padding:.05rem .4rem;margin-right:.4rem}
+  .note{background:var(--warn-bg);color:var(--warn);border-radius:8px;padding:.7rem .9rem;font-size:.9rem}
+  input[type=search]{width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit}
+  footer{max-width:1080px;margin:auto;padding:0 1.2rem 2rem;color:var(--muted);font-size:.85rem}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Pantau Kemanusiaan</h1>
+  <p>Pantauan undang-undang, garis panduan dan penguatkuasaan terhadap NGO dan yayasan di Malaysia.</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#ringkasan">Ringkasan</a><a href="#berita">Berita terkini</a><a href="#berkuatkuasa">Berkuat kuasa</a>
+  <a href="#akan-datang">Akan datang</a><a href="#semakan">Semak NGO</a><a href="#sumber">Sumber</a>
+</div></nav>
+<main>
+
+<section id="ringkasan">
+  <h2>Ringkasan</h2>
+  <p class="lead">Kemas kini analisis: 11 Disember 2026. Berita di bawah dikemas kini secara automatik setiap Isnin.</p>
+  <ul class="key">
+    <li><b>Sudah berkuat kuasa:</b> permohonan baharu s.44(6) LHDN wajib melalui e-Derma sejak 15 Jun 2026. CLBG mesti mendapat kelulusan SSM sebelum mengutip derma awam. Pindaan PDPA (DPO dan notifikasi pelanggaran data) berkuat kuasa sejak 2025.</li>
+    <li><b>Akan datang:</b> RoS sedang meminda Akta Pertubuhan 1966 kerana penalti salah guna dana kini hanya maksimum RM5,000. SPRM mencadangkan Akta Kebajikan (Charities Act). Belum ada draf yang didedahkan kepada umum.</li>
+    <li><b>Jurang:</b> belum ada undang-undang khusus untuk kutipan derma dalam talian. Akta 200 hanya meliputi kutipan fizikal.</li>
+    <li><b>Penguatkuasaan 2026:</b> sekurang-kurangnya tujuh NGO ditumpaskan SPRM, termasuk satu siasatan kira-kira RM230 juta.</li>
+  </ul>
+</section>
+
+<section id="berita">
+  <h2>Berita terkini</h2>
+  <p class="lead" id="kemaskini">Memuatkan…</p>
+  <input type="search" id="cari" placeholder="Cari tajuk atau sumber…" aria-label="Cari berita">
+  <div class="chips" id="chips"></div>
+  <ul class="news" id="senarai"></ul>
+</section>
+
+<section id="berkuatkuasa">
+  <h2>Undang-undang dan garis panduan berkuat kuasa</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Berkuat kuasa</th><th>Instrumen</th><th>Perkara utama</th><th>Siapa terkesan</th></tr></thead>
+    <tbody>
+      <tr><td>15 Jun 2026</td><td>LHDN – Sistem e-Derma</td><td>Permohonan baharu s.44(6) wajib melalui e-Derma (MyTax)</td><td>NGO yang memohon pengecualian cukai</td></tr>
+      <tr><td>14 Jul 2026</td><td>SSM – Garis Panduan CLBG (semakan)</td><td>Para 23(d): kutipan derma awam memerlukan kelulusan; kelulusan sah 1 tahun</td><td>Semua CLBG</td></tr>
+      <tr><td>Jul 2026</td><td>LHDN – GP Tabung Rumah Ibadat; GP Wakaf s.44(11D)</td><td>Akaun berasingan; kelulusan badan induk agama</td><td>Masjid, surau, tabung wakaf</td></tr>
+      <tr><td>2026–2028</td><td>MOF – potongan cukai s.44(11C)</td><td>Derma kepada program antirasuah oleh CSO layak potongan cukai</td><td>CSO program antirasuah</td></tr>
+      <tr><td>Feb 2026</td><td>MAIDAM – Enakmen Terengganu 2001, s.90(4)</td><td>Pungutan derma memerlukan kebenaran MAIDAM</td><td>Pengutip derma di Terengganu</td></tr>
+      <tr><td>23 Okt 2025</td><td>LHDN – GP kelulusan s.44(6)</td><td>Simpan dokumen 7 tahun; potongan penderma sehingga 10% pendapatan agregat</td><td>NGO berstatus 44(6)</td></tr>
+      <tr><td>2025</td><td>Akta Perlindungan Data Peribadi (Pindaan) 2024</td><td>DPO wajib; notifikasi pelanggaran data; penalti sehingga RM1 juta</td><td>NGO yang memegang data peribadi</td></tr>
+      <tr><td>Dis 2024</td><td>Pindaan Akta 208 &amp; Akta 258</td><td>Rekod pemunya benefisial; kuasa pemeriksaan Menteri</td><td>Pemegang amanah diperbadankan</td></tr>
+      <tr><td>Sedia ada</td><td>Akta 200 (1947)</td><td>Permit PDRM untuk kutipan fizikal sahaja</td><td>Kutipan jalanan/premis</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="akan-datang">
+  <h2>Perubahan akan datang</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Cadangan</th><th>Pencadang</th><th>Status</th><th>Kesan dijangka</th></tr></thead>
+    <tbody>
+      <tr><td>Pindaan Akta Pertubuhan 1966</td><td>RoS, KDN</td><td>Dalam penggubalan (Jul 2026)</td><td>Penalti lebih berat; kesalahan khusus kutipan dana; tatacara kutipan derma</td></tr>
+      <tr><td>Akta Kebajikan / Charities Act</td><td>SPRM (Mac 2026)</td><td>Cadangan; penyelarasan merentas agensi (Nov 2026)</td><td>Rejim tunggal kutipan derma awam, termasuk dalam talian</td></tr>
+      <tr><td>Tadbir urus NGO Islam</td><td>Hal Ehwal Agama, JPM</td><td>Program diperhebat (Apr 2026)</td><td>NGO yang mengutip infak, sedekah, zakat</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="semakan">
+  <h2>Cara menyemak mana-mana NGO</h2>
+  <p class="lead">Semakan pasif menggunakan sumber rasmi, sebelum menderma atau bekerjasama.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Semak</th><th>Sumber</th><th>Tanda merah</th></tr></thead>
+    <tbody>
+      <tr><td>Pendaftaran pertubuhan</td><td>Portal RoS (eROSES)</td><td>Tidak berdaftar atau dibatalkan</td></tr>
+      <tr><td>Kelulusan kutipan derma CLBG</td><td><a href="https://ssm.com.my/Pages/Services/Registration-of-Company-(ROC)/CLBG/CLBG.aspx" target="_blank" rel="noopener">Senarai CLBG SSM</a></td><td>Mengutip derma tanpa kelulusan atau kelulusan tamat</td></tr>
+      <tr><td>Status pengecualian cukai</td><td><a href="https://www.hasil.gov.my/institusi-organisasi-tabung/" target="_blank" rel="noopener">LHDN – Semakan Kelulusan Derma</a></td><td>Mendakwa derma boleh tolak cukai tetapi tiada dalam senarai</td></tr>
+      <tr><td>Kes dan siasatan</td><td>Kenyataan SPRM, PDRM, mahkamah</td><td>Nama NGO atau pengarah dalam siasatan</td></tr>
+      <tr><td>Kutipan dalam talian</td><td>Media sosial, laman crowdfunding</td><td>Akaun bank peribadi; tiada laporan penggunaan dana</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="sumber">
+  <h2>Sumber utama</h2>
+  <ul class="key">
+    <li><a href="https://www.hasil.gov.my/institusi-organisasi-tabung/garis-panduan-institusi-organisasi-tabung-bukan-berasaskan-keuntungan/" target="_blank" rel="noopener">LHDN – Garis panduan s.44(6)</a></li>
+    <li><a href="https://www.hasil.gov.my/perkhidmatan/" target="_blank" rel="noopener">LHDN – e-Derma wajib 15 Jun 2026</a></li>
+    <li><a href="https://www.ssm.com.my/Pages/Legal_Framework/Document/Guidelines%20on%20CLBG_140726.pdf" target="_blank" rel="noopener">SSM – Guidelines on CLBG (14 Jul 2026)</a></li>
+    <li><a href="https://www.thevibes.com/articles/news/126999/ssm-warns-ngos-against-collecting-public-donations-without-approval" target="_blank" rel="noopener">The Vibes – SSM warns NGOs (6 Sep 2026)</a></li>
+    <li><a href="https://www.bharian.com.my/amp/berita/nasional/2026/07/1582311/bhplus" target="_blank" rel="noopener">BH – RoS pinda Akta 832</a></li>
+    <li><a href="https://www.bharian.com.my/amp/berita/nasional/2026/03/1524555/bhplus" target="_blank" rel="noopener">BH – SPRM cadang tiga akta baharu</a></li>
+    <li><a href="https://www.bernama.com/bm/news.php?id=2372280" target="_blank" rel="noopener">Bernama – Tiada akta khusus derma dalam talian</a></li>
+    <li><a href="https://www.utusan.com.my/nasional/2026/02/terengganu-kuat-kuasa-enakmen-pungutan-derma-tanpa-kebenaran/" target="_blank" rel="noopener">Utusan – Terengganu kuat kuasa enakmen pungutan derma</a></li>
+  </ul>
+  <p class="note">Maklumat umum daripada sumber terbuka. Bukan nasihat undang-undang atau cukai.</p>
+</section>
+</main>
+<footer>Pantau Kemanusiaan · Berita dikumpul automatik daripada Google News RSS melalui GitHub Actions.</footer>
+
+<script>
+(function(){
+  var semua=[], aktif="Semua";
+  var el=function(id){return document.getElementById(id)};
+  function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function tarikh(iso){
+    if(!iso) return "";
+    var d=new Date(iso); if(isNaN(d)) return "";
+    return d.toLocaleDateString("ms-MY",{day:"numeric",month:"short",year:"numeric"});
+  }
+  function lukisChips(){
+    var kat=["Semua"]; semua.forEach(function(i){ if(kat.indexOf(i.kategori)<0) kat.push(i.kategori) });
+    el("chips").innerHTML=kat.map(function(k){return '<button class="chip'+(k===aktif?' on':'')+'" data-k="'+esc(k)+'">'+esc(k)+'</button>'}).join("");
+    Array.prototype.forEach.call(el("chips").children,function(b){b.onclick=function(){aktif=b.getAttribute("data-k");lukisChips();lukis()}});
+  }
+  function lukis(){
+    var q=el("cari").value.toLowerCase();
+    var s=semua.filter(function(i){
+      return (aktif==="Semua"||i.kategori===aktif) && (!q || (i.tajuk+" "+i.sumber).toLowerCase().indexOf(q)>=0);
+    }).slice(0,80);
+    el("senarai").innerHTML = s.length ? s.map(function(i){
+      return '<li><span class="tag">'+esc(i.kategori)+'</span><a href="'+esc(i.pautan)+'" target="_blank" rel="noopener">'+esc(i.tajuk)+'</a>'+
+             '<div class="meta">'+esc(i.sumber)+(i.tarikh?' · '+tarikh(i.tarikh):'')+'</div></li>';
+    }).join("") : '<li class="meta">Tiada berita lagi. Ia akan muncul selepas larian automatik pertama.</li>';
+  }
+  el("cari").addEventListener("input",lukis);
+  fetch("data/berita.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+    semua=d.item||[];
+    el("kemaskini").textContent = d.dikemas_kini ? "Dikemas kini: "+tarikh(d.dikemas_kini)+" · "+semua.length+" berita" : "Belum ada larian automatik.";
+    lukisChips(); lukis();
+  }).catch(function(){ el("kemaskini").textContent="Gagal memuatkan data berita."; lukis(); });
+})();
+</script>
+</body>
+</html>
