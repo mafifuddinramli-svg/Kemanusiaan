@@ -13,6 +13,7 @@ import json
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -66,8 +67,7 @@ SYARAT_KATEGORI = {"Yayasan Ikhlas": ["ikhlas"]}
 SUMBER_DISEKAT = ["vietnam.vn"]
 
 # ----------------------------------------------------------- antarabangsa
-EDISI_EN = [("US", "en-US", "US:en"), ("GB", "en-GB", "GB:en"), ("SG", "en-SG", "SG:en"),
-            ("AU", "en-AU", "AU:en"), ("IN", "en-IN", "IN:en")]
+EDISI_EN = [("US", "en-US", "US:en"), ("GB", "en-GB", "GB:en"), ("SG", "en-SG", "SG:en")]
 EDISI_ID = [("ID", "id", "ID:id")]
 
 CARIAN_ANTARABANGSA_EN = [
@@ -93,12 +93,14 @@ CARIAN_ANTARABANGSA_ID = [
     "relawan Malaysia kemanusiaan",
 ]
 
+# Kata kuat sahaja: mesti merujuk organisasi/sektor, bukan sekadar "derma"
 KATA_RELEVAN_ANTARABANGSA = [
     "ngo", "ngos", "npo", "charity", "charities", "charitable", "foundation", "nonprofit",
-    "non-profit", "civil society", "humanitarian", "donation", "donations", "donor", "activist",
-    "activists", "rights group", "rights groups", "human rights defenders", "freedom of association",
-    "societies act", "volunteer", "volunteers", "relief", "aid group", "aid groups", "zakat", "waqf",
-    "lsm", "yayasan", "relawan", "bantuan", "kemanusiaan", "derma", "donasi", "macc",
+    "non-profit", "civil society", "humanitarian group", "humanitarian organisation",
+    "humanitarian organization", "aid group", "aid groups", "activist", "activists",
+    "rights group", "rights groups", "human rights defenders", "freedom of association",
+    "societies act", "charities act", "zakat", "waqf", "lsm", "yayasan", "organisasi kemanusiaan",
+    "lembaga kemanusiaan", "ormas", "macc", "anti-graft",
 ]
 
 # Domain media Malaysia: item daripada sumber ini bukan "luar negara"
@@ -167,10 +169,19 @@ def rss_url(q: str, hl="ms", gl="MY", ceid="MY:ms") -> str:
     )
 
 
-def fetch(url: str, timeout=30) -> bytes:
+def fetch(url: str, timeout=30, cubaan=3) -> bytes:
+    """Ambil URL; jika disekat sementara (429/503), tunggu dan cuba semula."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (pantau-kemanusiaan)"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for n in range(cubaan):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and n < cubaan - 1:
+                tunggu = int(e.headers.get("Retry-After") or 0) or 30 * (n + 1)
+                time.sleep(min(tunggu, 90))
+                continue
+            raise
 
 
 def parse(xml_bytes: bytes, kategori: str, kata_kunci: str):
@@ -241,7 +252,7 @@ def kumpul_domestik(ralat):
                 hasil.extend(parse(fetch(rss_url(q)), kategori, q))
             except Exception as e:
                 ralat.append(f"{q}: {e}")
-            time.sleep(1)
+            time.sleep(1.5)
     return hasil
 
 
@@ -257,7 +268,7 @@ def kumpul_antarabangsa(ralat):
                 hasil.append(it)
         except Exception as e:
             ralat.append(f"[{negara}] {q}: {e}")
-        time.sleep(0.7)
+        time.sleep(1.5)
     return hasil
 
 
@@ -283,7 +294,7 @@ def main() -> int:
         dilihat_asal.add(k)
         if diterjemah + gagal >= MAX_TERJEMAH_SEKALI:
             break
-        bm, enjin = terjemah(it["tajuk_asal"], "auto")
+        bm, enjin = terjemah(it["tajuk_asal"], it.get("bahasa_asal") or "auto")
         it["tajuk"] = bm
         it["diterjemah"] = enjin is not None
         it["enjin_terjemah"] = enjin
@@ -296,7 +307,7 @@ def main() -> int:
     # Cuba semula terjemahan yang gagal pada larian lepas
     for it in lama:
         if it.get("antarabangsa") and not it.get("diterjemah") and diterjemah < MAX_TERJEMAH_SEKALI:
-            bm, enjin = terjemah(it.get("tajuk_asal") or it["tajuk"], "auto")
+            bm, enjin = terjemah(it.get("tajuk_asal") or it["tajuk"], it.get("bahasa_asal") or "auto")
             if enjin:
                 it.update({"tajuk": bm, "diterjemah": True, "enjin_terjemah": enjin})
                 diterjemah += 1
