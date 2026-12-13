@@ -1,9 +1,25 @@
 {
- "dikemas_kini": "2026-12-12T01:46:53+00:00",
- "jumlah": 31,
- "jumlah_antarabangsa": 18,
+ "dikemas_kini": "2026-12-13T01:54:57+00:00",
+ "jumlah": 32,
+ "jumlah_antarabangsa": 19,
  "ralat": [],
  "item": [
+  {
+   "tajuk": "Acara amal diadakan di Malaysia bagi memperingati Heydar Aliyev",
+   "pautan": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXpyV0swSnprNEp6Qkx4LWZRdUdXNk03cDlCVmE4cjFXN1dCdTctVEJ0cGNaUzF3aE9TdGJOT3dKd3d4MEdySkE4ZUVLNUVYSzNSeGhzWFZDZ25LYWxmc1pFbWNuUHVFdVdJTVZTMVRNbFQwZUhFRy1PNWI5R0x4SWhFeVY3UXJxaWc3YnBIT2xxYVE0M3FCekNWSQ?oc=5",
+   "sumber": "Report.az",
+   "sumber_url": "https://report.az",
+   "tarikh": "2026-12-12T10:37:12+00:00",
+   "kategori": "Antarabangsa",
+   "kata_kunci": "Malaysia charity donations",
+   "antarabangsa": true,
+   "tajuk_asal": "Charity event held in Malaysia in memory of Heydar Aliyev",
+   "bahasa_asal": "en",
+   "edisi": "US",
+   "diterjemah": true,
+   "enjin_terjemah": "mymemory",
+   "jenis": "Berita"
+  },
   {
    "tajuk": "Ambil iktibar derita ibu, tiga beradik derma organ bapa",
    "pautan": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nYUlURmZoSjF5M2lNSEwzWFJsclJ4TkhPMzFzWWtnTy1xM2Z3d1NwaE11alhSM2kwTzlQNlBwaFpfWHR3Y0JIX2Z2b2NTTTZIWXR5OVhKLTltdmFwcmc?oc=5",
@@ -137,8 +153,8 @@
    "sumber": "Berita Harian",
    "sumber_url": "https://www.bharian.com.my",
    "tarikh": "2026-11-19T08:00:00+00:00",
-   "kategori": "Penguatkuasaan",
-   "kata_kunci": "NGO seleweng dana derma"
+   "kategori": "Agama & zakat",
+   "kata_kunci": "NGO Islam tadbir urus dana"
   },
   {
    "tajuk": "Banjir Mon­sun: 7,997 Sukarelawan Yayasan Ikhlas Sedia Digerakkan",
