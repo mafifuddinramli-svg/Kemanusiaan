@@ -1,9 +1,70 @@
 {
- "dikemas_kini": "2026-12-15T01:49:56+00:00",
- "jumlah": 35,
- "jumlah_antarabangsa": 21,
+ "dikemas_kini": "2026-12-16T01:25:28+00:00",
+ "jumlah": 42,
+ "jumlah_antarabangsa": 22,
  "ralat": [],
  "item": [
+  {
+   "tajuk": "Pengerusi pertubuhan kebajikan didenda RM3,000 langgar Akta Pertubuhan",
+   "pautan": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNWZZTHBRMjZxYWIzb2lPMGppNVh5Nk0zQno4MDJLYUxYcXVkcVkyZFE1MzhacFdoRTB1UFo0TTgzWTRQTk1Vem1rMXJQTEdEVVo4WkYzbGpsVTdpRktrS2tSOW9nanI4Y3FoWkE4d1RhTmdPb2xQN01pWEdnM1NySFBZdTE3TFNUaWpLS1FjbXZPa21oUHItSVpKaXN1Tk1L?oc=5",
+   "sumber": "https://utusanmelayuplus.com/",
+   "sumber_url": "https://utusanmelayuplus.com",
+   "tarikh": "2026-12-15T13:22:28+00:00",
+   "kategori": "Perundangan",
+   "kata_kunci": "\"Akta Pertubuhan\" pindaan"
+  },
+  {
+   "tajuk": "'Kami benar-benar bimbang tentang masa depan': Enam aktivis muda mendesak Malaysia menghentikan penebangan hutan",
+   "pautan": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNendYSTl6dUlKc3gyQ3Q4SmJ2d285TlhWbnMzbjdfbjVoZzBic29lWllCNU9IbmFPSzN2U1k1WTcxNFRrWlh4NzNuTTBWc2RQNGt2T0daeTQyQlV2eXowSk4zQk9ST1poSXo2ZUdWM1lBbm9ZLXNTRjN0Q090WFhoRnREVWZ5eTdfaGZFYg?oc=5",
+   "sumber": "The Cool Down",
+   "sumber_url": "https://www.thecooldown.com",
+   "tarikh": "2026-12-15T13:12:00+00:00",
+   "kategori": "Antarabangsa",
+   "kata_kunci": "Malaysia nonprofit",
+   "antarabangsa": true,
+   "tajuk_asal": "'We are really worried about the future': Six young activists press Malaysia to halt deforestation",
+   "bahasa_asal": "en",
+   "edisi": "US",
+   "diterjemah": true,
+   "enjin_terjemah": "mymemory",
+   "jenis": "Berita"
+  },
+  {
+   "tajuk": "Pengerusi pertubuhan kebajikan didenda RM3,000",
+   "pautan": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGlFMHk2QlRfZjJvZmxxSWdiTWNRWnU2aExnN2ZqcWFLYW9rZEl6UkdMdW9TMnZBNzlmSEpVeTB3NmJPM1ZuQTZoNkV2S0ZZcE44UkdWUDhBQ2ZNZnY0b0J3Wk50bFFRZTF6V0NtZ2Jsc0hGT0lLWGlxWWdYd05kNFByV2ZFdjlKMm11aHQ5T3IyN292Z1QzVkFTWDB1U1JlVkt0Ykp0OV90YVZP0gGsAUFVX3lxTE1saUUweTZCVF9mMm9mbHFJZ2JNY1FadTZoTGc3ZmpxYUthb2tkSXpSR0x1b1MydkE3OWZISlV5MHc2Yk8zVm5BNmg2RXZLRllwTjhSR1ZQOEFDZk1mdjRvQndaTnRsUVFlMXpXQ21nYmxzSEZPSUtYaXFZZ1h3TmQ0UHJXZkV2OUoybXVodDlPcjI3b3ZnVDNWQVNYMHVTUmVWS3RiSnQ5X3RhVk8?oc=5",
+   "sumber": "Berita Harian",
+   "sumber_url": "https://www.bharian.com.my",
+   "tarikh": "2026-12-15T12:19:57+00:00",
+   "kategori": "Perundangan",
+   "kata_kunci": "\"Akta Pertubuhan\" pindaan"
+  },
+  {
+   "tajuk": "Pengerusi pertubuhan didenda RM3,000 atas dua kesalahan",
+   "pautan": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1U4bFM5T280QzRmSzh0OVhvQ0xUMEIzT2RZRVRreV9BV2NGZkRGTGN2dERHQ0Frd0VRd05GdmdfNHFfNXFHYmZ1NUd0OEtheHFpZy0zTkVVRUNCT1dfSGUxTGp3MXlnSk83eGdoS3c3QnhNbTFMOVlpQlRlaktDbXlVbWNjeVJaWDVPSA?oc=5",
+   "sumber": "https://utusansarawak.com.my/",
+   "sumber_url": "https://utusansarawak.com.my",
+   "tarikh": "2026-12-15T11:28:41+00:00",
+   "kategori": "Perundangan",
+   "kata_kunci": "\"Akta Pertubuhan\" pindaan"
+  },
+  {
+   "tajuk": "Pengerusi pertubuhan didenda, jalankan aktiviti keagamaan dan pamer lambang tanpa kelulusan",
+   "pautan": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVRvbmYtUWdNTzUxN3NYeUhFTHlxemtPeDF0dlVtdVFLbi1zTzREMmRIZk5TZUdIRFJwNXBxZFQzS3FfSUozSG1STWhmSzZHQVRzaHNtWFFIYlkwVGtqMlhfZVYtLTNEcTY0SXFpRkRCcHJkNnFJbkJJOTJTb1FTa2VSbzFhbVBCRGsySmtPOGxZZmd3Z3ZXVTM4Y2lZdDR1Qzh6ZUxZbE4zUUZZMEROQ2tIWU90c2lZbnJVeHkzMGQ?oc=5",
+   "sumber": "Utusan Borneo",
+   "sumber_url": "https://www.utusanborneo.com.my",
+   "tarikh": "2026-12-15T08:42:59+00:00",
+   "kategori": "Perundangan",
+   "kata_kunci": "\"Akta Pertubuhan\" pindaan"
+  },
+  {
+   "tajuk": "Pengerusi NGO wanita ditahan seleweng dana",
+   "pautan": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2JFbEYzR3J6UHkzemg4THhDekhybGlGcjdORFU2TEpiVzVoRmxLbWVYSkJuMVRHR0lPcml6MWNycXFpTW54N2pGcUw1OGRBRk1qaVdXVl9FZVBXTzBjd18ySUdPUVRfcmhrNjdCR3VuX3lvS2pHZC0yd3pIQTNpT3ZDUVdfR21LY1RKWmliM1JKQ1BFbGR0ejk3R09aQTAzWXfSAaIBQVVfeXFMUE9iRWxGM0dyelB5M3poOEx4Q3pIcmxpRnI3TkRVNkxKYlc1aEZsS21lWEpCbjFUR0dJT3JpejFjcnFxaU1ueDdqRnFMNThkQUZNamlXV1ZfRWVQV08wY3dfMklHT1FUX3JoazY3Qkd1bl95b0tqR2QtMnd6SEEzaU92Q1FXX0dtS2NUSlppYjNSSkNQRWxkdHo5N0dPWkEwM1l3?oc=5",
+   "sumber": "Berita Harian",
+   "sumber_url": "https://www.bharian.com.my",
+   "tarikh": "2026-12-15T08:40:36+00:00",
+   "kategori": "Penguatkuasaan",
+   "kata_kunci": "SPRM NGO derma"
+  },
   {
    "tajuk": "Enam badan amal di Malaysia, Singapura menerima lebih daripada RM1 juta dalam bentuk geran",
    "pautan": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQVFidnBMQnBva3NSdHYyN01rd0o5OEFPTC01dzdHS1Uyb1RrQXpFamctT1NiVWdZUUYwS1VCak1nYjRQRTlQZlRjcV95Q1JLOEVxdUJJN09HRXdsRHpCNUN5YTk5SnJucHRTay1LZW9hTGpsSEw0NzJJdmUtaXhtWlRFbDBKMUxrQ1dHa29md0syWlFYLVhLRmlqVXFOSlVrOTlNN1dfZFFhRzAtb3NkcXlsZ05ucHJvZmJPeQ?oc=5",
@@ -187,6 +248,15 @@
    "tarikh": "2026-11-22T08:00:00+00:00",
    "kategori": "Penguatkuasaan",
    "kata_kunci": "SPRM NGO derma"
+  },
+  {
+   "tajuk": "Pengarah NGO direman 4 hari bantu siasatan kes seleweng dana",
+   "pautan": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN19jOC12dkxIbVJLb241SVZiak9HZEMxcDk0YTIyODRlcFN3bWJscEJPLXFxVHE3OTNfdllOMDRNZ3dCQTJubVFOSXQwa1VhRmFNMEpVQ1RWeklBNUdudktVMXRCUWduU0tSa0xWQ0ZOdXhnT3Rrby01WktyVTVpVEdFY0cxRGc?oc=5",
+   "sumber": "Harian Metro",
+   "sumber_url": "https://www.hmetro.com.my",
+   "tarikh": "2026-11-21T08:00:00+00:00",
+   "kategori": "Penguatkuasaan",
+   "kata_kunci": "NGO seleweng dana derma"
   },
   {
    "tajuk": "Pengarah NGO ditahan di KLIA2, disyaki seleweng dana RM85,468",
